@@ -347,6 +347,38 @@
             </td>
           </tr>
 
+          <tr onmouseout="spadag_stop()" onmouseover="spadag_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div id='spadag_still'><img src="publications/SpaDAG/static/images/pipeline.png" width="200"></div>
+              <script type="text/javascript">
+                function spadag_start() {
+                  toggleTeaser('spadag', true);
+                }
+
+                function spadag_stop() {
+                  toggleTeaser('spadag', false);
+                }
+                spadag_stop()
+              </script>
+            </td>
+            <td width="75%" valign="middle">
+              <a href="https://w-ted.github.io/publications/SpaDAG/">
+                <papertitle>SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning</papertitle>
+              </a>
+              <br>
+              <strong>Yuxin Wang</strong>,
+              <a href="https://mizhenxing.github.io/" target="_blank">Zhenxing Mi</a>,
+              <a href="https://openreview.net/profile?id=~Tianyuan_Qu2" target="_blank">Tianyuan Qu</a>,
+              <a href="https://www.danxurgb.net/" target="_blank">Dan Xu</a>
+              <br>
+              <em>arXiv</em>, 2026
+              <br>
+              <a href="https://w-ted.github.io/publications/SpaDAG/">project page</a> /
+              <a href="https://arxiv.org/abs/2612.09018">arxiv</a> /
+              <a href="https://github.com/W-Ted/SpaDAG">code</a>
+            </td>
+          </tr>
+
           <tr onmouseout="depthvlm_stop()" onmouseover="depthvlm_start()">
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div id='depthvlm_still'><img src="images/depthvlm.png" width="200"></div>
